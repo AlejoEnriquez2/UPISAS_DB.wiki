@@ -41,22 +41,22 @@ For the connection with the database, you can follow the next guide.
 2. Login with the credentials
 - User: admin
 - Password: admin
-<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i1.png" width="700">
+<img src="hhttps://github.com/AlejoEnriquez2/UPISAS_DB/blob/master/manual/i2.png" width="700">
 
 
 3. Click on DASHBOARDS
 <img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i2.png" width="700">
 
 4. Click on + Add Visualization
-<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i3.png" width="700">
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/master/manual/i3.png" width="700">
 
 
 5. Click in Configure a New Data Source
-<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i4.png" width="700">
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/master/manual/i4.png" width="700">
 
 
 6. Find PostgreSQL on the list of data sources and click on it
-<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i5.png" width="700">
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/master/manual/i5.png" width="700">
 
 
 7. Add the information as it follows:
@@ -67,11 +67,11 @@ For the connection with the database, you can follow the next guide.
 
 And disable the TLS/SSL Mode
 
-<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i6.png" width="700">
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/master/manual/i6.png" width="700">
 
 
 8. Test the connection and click on Build a Dashboard button on the upper right corner
-<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i7.png" width="700">
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/master/manual/i7.png" width="700">
 
 9. Select the data source you just created and on the Query tab, put **run** on the Table field, and ***** on the Column. Then click on Run Query, and on the index bellow the graph select ony **run_time** to have relevant information about the time it took to process each run. 
 <img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/master/manual/i11.png" width="700">
