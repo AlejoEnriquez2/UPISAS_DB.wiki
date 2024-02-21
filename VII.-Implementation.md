@@ -41,11 +41,11 @@ For the connection with the database, you can follow the next guide.
 2. Login with the credentials
 - User: admin
 - Password: admin
-<img src="hhttps://github.com/AlejoEnriquez2/UPISAS_DB/blob/master/manual/i2.png" width="700">
+<img src="hhttps://github.com/AlejoEnriquez2/UPISAS_DB/blob/master/manual/i1.png" width="700">
 
 
 3. Click on DASHBOARDS
-<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i2.png" width="700">
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/master/manual/i2.png" width="700">
 
 4. Click on + Add Visualization
 <img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/master/manual/i3.png" width="700">
