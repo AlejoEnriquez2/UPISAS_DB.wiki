@@ -28,6 +28,16 @@ Run
      execute_data: Data from the execute phase
 
 
+
+***
+
+
+The following is a class diagram for this system.
+
+
+[![Screenshot-2024-02-21-at-15-17-37-1-1.png](https://i.postimg.cc/hjwvCNwB/Screenshot-2024-02-21-at-15-17-37-1-1.png)](https://postimg.cc/476Xy2sL)
+
+In this logic, we have put that a particular exemplar can have multiple runs. Each run will only belong to a particular exemplar.
 ***
 
 # Future versions
@@ -41,15 +51,3 @@ User
      email: Email of the user (optional)
      runs: A list of associated runs (this will be a list of Run IDs)
 
-
-The following is a class diagram for this system.
-
-[![UPISAS-drawio.png](https://i.postimg.cc/hPXwM3ND/UPISAS-drawio.png)](https://postimg.cc/PPk25Kt9)
-
-In this logic, we have put that a particular exemplar can have multiple runs. Each run will only belong to a particular exemplar.
-
-[![Screenshot-2024-02-21-at-15-17-37.png](https://i.postimg.cc/3Rf2CSYM/Screenshot-2024-02-21-at-15-17-37.png)](https://postimg.cc/S28XmGnV)
-
-[![Screenshot-2024-02-21-at-15-17-37.png](https://i.postimg.cc/c4k4xpTG/Screenshot-2024-02-21-at-15-17-37.png)](https://postimg.cc/7f7yXQpK)
-
-[![Screenshot-2024-02-21-at-15-17-37-1.png](https://i.postimg.cc/mgRfG8WW/Screenshot-2024-02-21-at-15-17-37-1.png)](https://postimg.cc/hfC3L8G2)
