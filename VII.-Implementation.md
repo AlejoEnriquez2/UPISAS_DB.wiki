@@ -12,10 +12,72 @@ Elasticsearch is a distributed, RESTful search and analytics engine capable of a
 
 For a quick start guide on Elasticsearch [8.12](https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html), you can refer to the official documentation [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html). [It covers how to install and run Elasticsearch and Kibana, add a simple dataset to Elasticsearch, and run basic searches](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html).
 
+### TimescaleDB 2.4
+
+TimescaleDB is a powerful, open-source time-series SQL database optimized for fast ingest and complex queries. It is engineered up from PostgreSQL and packaged as a PostgreSQL extension, combining the ease-of-use of SQL with the reliability and tooling of PostgreSQL.
+
+As an integral part of your time-series data stack, it centrally stores your data for high-speed insertions, complex queries, and effective analytics that scale effortlessly.
+
+For a quick start guide on the implementation of TimescaleDB with dockers [2.4](https://docs.timescale.com/self-hosted/latest/install/installation-docker/), you can refer to the official documentation [here](https://docs.timescale.com/latest/getting-started). It covers how to install and run TimescaleDB, create a hypertable, insert data into the hypertable, and run basic SQL queries. This will help you get up and running with TimescaleDB quickly and efficiently.
+
+
 ### Kibana
 Kibana is a user interface that lets you visualize your Elasticsearch data and navigate the Elastic Stack. 
 
 For a quick start guide on Kibana, you can refer to the official documentation [here](https://www.elastic.co/guide/en/kibana/current/get-started.html). It covers how to set up Kibana on cloud, add a sample data set to explore and visualize, and create a visualization panel.
+
+
+### Grafana 10.2.3
+Grafana is a multi-platform open-source analytics and interactive visualization web application. It provides charts, graphs, and alerts for the web when connected to supported data sources, making it a go-to tool for visualizing metrics.
+
+As a core part of your data visualization stack, it allows you to create, explore, and share dashboards fostering a data-driven culture. It’s designed for analyzing and visualizing metrics such as counters and gauges.
+
+For a quick start guide on Grafana 10.2.3, you can refer to the official documentation [here](https://grafana.com/docs/grafana/latest/setup-grafana/installation/docker/). It covers how to install Grafana, connect to a data source, and create a dashboard. But the implementation is already done in the docker compose. 
+
+For the connection with the database, you can follow the next guide. 
+1. Open grafana on a browser. 
+`http://localhost:3001/`
+
+2. Login with the credentials
+- User: admin
+- Password: admin
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i1.png" width="700">
+
+
+3. Click on DASHBOARDS
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i2.png" width="700">
+
+4. Click on + Add Visualization
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i3.png" width="700">
+
+
+5. Click in Configure a New Data Source
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i4.png" width="700">
+
+
+6. Find PostgreSQL on the list of data sources and click on it
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i5.png" width="700">
+
+
+7. Add the information as it follows:
+- Host: db_dockers-timescaledb-1:5432
+- Database: dbname
+- User: admin
+- Password: admin
+
+And disable the TLS/SSL Mode
+
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i6.png" width="700">
+
+
+8. Test the connection and click on Build a Dashboard button on the upper right corner
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i7.png" width="700">
+
+9. Select the data source you just created and on the Query tab, put **run** on the Table field, and ***** on the Column. Then click on Run Query, and on the index bellow the graph select ony **run_time** to have relevant information about the time it took to process each run. 
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i11.png" width="700">
+
+
+
 
 ### Docker
 Docker is used for containerizing the application. It is a platform designed to make it easier to create, deploy, and run applications by using containers.
