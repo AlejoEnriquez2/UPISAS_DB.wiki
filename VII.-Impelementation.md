@@ -1,4 +1,3 @@
-# Software Documentation
 
 ## Overview
 This interface utilizes Elasticsearch 8.12 for the databases, Kibana for data visualization, and Docker for containerization.
