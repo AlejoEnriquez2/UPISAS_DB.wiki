@@ -74,7 +74,7 @@ And disable the TLS/SSL Mode
 <img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i7.png" width="700">
 
 9. Select the data source you just created and on the Query tab, put **run** on the Table field, and ***** on the Column. Then click on Run Query, and on the index bellow the graph select ony **run_time** to have relevant information about the time it took to process each run. 
-<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/cbaf50ece0aab869642c768bd527c7f3c712fa4d/manual/i11.png" width="700">
+<img src="https://github.com/AlejoEnriquez2/UPISAS_DB/blob/master/manual/i11.png" width="700">
 
 
 
