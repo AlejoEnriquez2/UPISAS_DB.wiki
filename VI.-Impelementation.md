@@ -1,1 +1,1 @@
-kldjflsdk
+For the implementation, we decided to try two different databases and dashboard tools, the first implementation is ElasticSearchDB with KIBANA, and for the second implementation is TimeScaleDB with Grafana.
